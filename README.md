@@ -1,7 +1,5 @@
 # Nave (Lab 4)
 
-Renderizador de software mínimo en Rust que carga un modelo OBJ y rasteriza sus triángulos con z-buffer. Preparado para entrega académica.
-
 
 ## Requisitos
 - Rust + Cargo
@@ -16,6 +14,9 @@ cargo run --release
 - S: guardar `screenshot.png`
 - ESC: salir
 
+## Evidencia 
+
+<img width="800" height="800" alt="screenshot" src="https://github.com/user-attachments/assets/e78ba3be-8a67-4a65-b329-b823af4ac5f1" />
 
 
 ## Estructura
